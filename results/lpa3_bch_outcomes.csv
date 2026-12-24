@@ -1,0 +1,13 @@
+sample,outcome,profile,mean,se,overall_chi2,overall_p
+full_N248,GPA,Low All-Around,3.255,0.077,14.194,0.001
+full_N248,GPA,Moderate Intrapersonal Low Other-Based,3.352,0.061,14.194,0.001
+full_N248,GPA,High All-Around,3.565,0.048,14.194,0.001
+full_N248,CTA,Low All-Around,2.213,0.078,12.476,0.002
+full_N248,CTA,Moderate Intrapersonal Low Other-Based,2.343,0.083,12.476,0.002
+full_N248,CTA,High All-Around,2.608,0.081,12.476,0.002
+sens_N239,GPA,Low All-Around,3.229,0.080,14.516,0.001
+sens_N239,GPA,Moderate Intrapersonal Low Other-Based,3.361,0.061,14.516,0.001
+sens_N239,GPA,High All-Around,3.561,0.049,14.516,0.001
+sens_N239,CTA,Low All-Around,2.161,0.085,15.129,0.001
+sens_N239,CTA,Moderate Intrapersonal Low Other-Based,2.325,0.082,15.129,0.001
+sens_N239,CTA,High All-Around,2.617,0.082,15.129,0.001

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Achieving More, Worrying More: 3 x 2 Achievement Goals, GPA, and Cognitive Test Anxiety (analysis code)"
+authors:
+  - family-names: Ekabe
+    given-names: Dickson E.
+    affiliation: Ball State University
+  - family-names: Cassady
+    given-names: Jerrell C.
+    affiliation: Ball State University
+license: MIT

@@ -1,0 +1,12 @@
+model,statistic,full_N248,sens_N239
+3-profile LPA,profile sizes (%),24 / 37 / 38,22 / 39 / 39
+3-profile LPA,entropy,.892,.889
+1 class x 2 factors,CFI / RMSEA / SRMR,.969 / .091 / .039,.973 / .086 / .044
+1 class x 2 factors,factor correlation,.46,.45
+1 class x 2 factors,BIC,4456.6,4231.0
+3 classes x 2 factors,BIC,4373.6,4143.8
+3 classes x 2 factors,class sizes (%),69 / 17 / 15,83 / 14 / 3
+SEM,CFI / RMSEA / SRMR,.941 / .072 / .032,.947 / .072 / .030
+SEM,other-avoidance -> GPA (beta),".34, p = .001",".35, p = .001"
+SEM,self-approach -> GPA (beta),"-.28, p = .048","-.23, p = .067"
+SEM,R2 GPA / CTA,.15 / .11,.15 / .13

@@ -1,0 +1,37 @@
+TITLE: SENSITIVITY (N minus flagged cases): hybrid 3 classes x 2 factors
+DATA: FILE = ags.dat;
+VARIABLE:
+  NAMES =
+    cgpa ctam plat id
+    ta1-ta3 tv1-tv3 sa1-sa3 sv1-sv3 oa1-oa3 ov1-ov3
+    ca1-ca25
+    tap tav sap sav oap oav map mav pap pav elev;
+  MISSING ARE ALL (-999);
+  IDVARIABLE = id;
+  USEVARIABLES = tap tav sap sav oap oav;
+  CLASSES = c(3);
+  USEOBSERVATIONS = id NE 8 AND id NE 14 AND id NE 117 AND id NE 129 AND
+     id NE 135 AND id NE 150 AND id NE 176 AND id NE 197 AND id NE 203;
+ANALYSIS:
+  TYPE = MIXTURE;
+  ESTIMATOR = MLR;
+  STARTS = 2000 500;
+  STITERATIONS = 50;
+  PROCESSORS = 4;
+MODEL:
+  %OVERALL%
+  fi BY tap* tav sap sav;          ! intrapersonal goals
+  fo BY oap* (L1)                   ! other-based goals; two indicators,
+        oav  (L1);                  ! loadings held equal (avoids a Heywood case)
+  fi@1; fo@1;
+  fi WITH fo;
+  %c#1%
+  [tap tav sap sav oap oav];
+  [fi@0 fo@0];
+  %c#2%
+  [tap tav sap sav oap oav];
+  [fi@0 fo@0];
+  %c#3%
+  [tap tav sap sav oap oav];
+  [fi@0 fo@0];
+OUTPUT: TECH1;

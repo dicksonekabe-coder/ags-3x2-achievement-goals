@@ -1,0 +1,14 @@
+model,type,classes,factors,LL,npar,BIC,entropy,smallest_class_pct,smallest_class_n,notes
+4 classes x 2 factors,Hybrid,4,2,-2062.74,39,4340.5,0.909,2.4,6,best LL replicated; SE warning (near-singular matrix) tied to the 6-person class
+4 classes x 1 factor,Hybrid,4,1,-2074.41,39,4363.8,0.908,9.6,24,best LL replicated
+3 classes x 2 factors,Hybrid,3,2,-2098.57,32,4373.6,0.874,14.8,37,best LL replicated; most interpretable hybrid
+3 classes x 1 factor,Hybrid,3,1,-2112.30,32,4401.0,0.895,9.6,24,best LL replicated
+2 classes x 2 factors,Hybrid,2,2,-2134.08,25,4406.0,0.987,3.5,9,best LL replicated
+2 classes x 1 factor,Hybrid,2,1,-2155.85,25,4449.5,0.901,22.9,57,best LL replicated
+1 class x 2 factors,Dimensional,1,2,-2178.69,18,4456.6,,,,
+6 profiles,Categorical,6,0,-2126.66,47,4512.4,0.908,3.6,,
+5 profiles,Categorical,5,0,-2160.54,40,4541.6,0.923,3.6,,
+1 class x 1 factor,Dimensional,1,1,-2263.04,18,4625.3,,,,
+4 profiles,Categorical,4,0,-2231.18,33,4644.3,0.922,4.0,,
+3 profiles (retained),Categorical,3,0,-2320.84,26,4785.0,0.892,24.2,60,
+1 class no factors,Baseline,1,0,-2728.97,12,5524.1,,100,248,

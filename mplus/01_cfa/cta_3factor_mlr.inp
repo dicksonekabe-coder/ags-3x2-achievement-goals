@@ -1,0 +1,18 @@
+TITLE: CTA three correlated factors (MLR)
+DATA: FILE = ags.dat;
+VARIABLE:
+  NAMES =
+    cgpa ctam plat id
+    ta1-ta3 tv1-tv3 sa1-sa3 sv1-sv3 oa1-oa3 ov1-ov3
+    ca1-ca25
+    tap tav sap sav oap oav map mav pap pav elev;
+  MISSING ARE ALL (-999);
+  IDVARIABLE = id;
+  USEVARIABLES = ca1-ca25;
+ANALYSIS:
+  ESTIMATOR = MLR;
+MODEL:
+  arou BY ca1 ca2 ca7 ca8 ca11;
+  worr BY ca3 ca5 ca9 ca10 ca12 ca14 ca16 ca18 ca20 ca22 ca23;
+  inco BY ca4 ca6 ca13 ca15 ca17 ca19 ca21 ca24 ca25;
+OUTPUT: STDYX;

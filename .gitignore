@@ -1,0 +1,25 @@
+# Participant data and anything derived at the individual level: never commit
+data/*
+!data/README.md
+*.sav
+*.dat
+results/careless_responding_flags.csv
+results/table1_correlations.csv
+results/table3_descriptives.csv
+results/assumption_checks.txt
+results/synthetic/
+
+# Mplus outputs (may echo individual data); keep the inputs
+mplus/**/*.out
+mplus/**/*.gh5
+mplus/**/*.dgm
+mplus/**/*.svg
+mplus/**/*.sav
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*

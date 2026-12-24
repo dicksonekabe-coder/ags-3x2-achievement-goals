@@ -1,0 +1,16 @@
+TITLE: CTA one-factor model (MLR)
+DATA: FILE = ags.dat;
+VARIABLE:
+  NAMES =
+    cgpa ctam plat id
+    ta1-ta3 tv1-tv3 sa1-sa3 sv1-sv3 oa1-oa3 ov1-ov3
+    ca1-ca25
+    tap tav sap sav oap oav map mav pap pav elev;
+  MISSING ARE ALL (-999);
+  IDVARIABLE = id;
+  USEVARIABLES = ca1-ca25;
+ANALYSIS:
+  ESTIMATOR = MLR;
+MODEL:
+  cta BY ca1-ca25;
+OUTPUT: STDYX;

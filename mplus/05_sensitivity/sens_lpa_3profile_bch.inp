@@ -1,0 +1,24 @@
+TITLE: SENSITIVITY (N minus flagged cases): 3-profile LPA with BCH
+DATA: FILE = ags.dat;
+VARIABLE:
+  NAMES =
+    cgpa ctam plat id
+    ta1-ta3 tv1-tv3 sa1-sa3 sv1-sv3 oa1-oa3 ov1-ov3
+    ca1-ca25
+    tap tav sap sav oap oav map mav pap pav elev;
+  MISSING ARE ALL (-999);
+  IDVARIABLE = id;
+  USEVARIABLES = tap tav sap sav oap oav;
+  AUXILIARY = cgpa (BCH) ctam (BCH);
+  CLASSES = c(3);
+  USEOBSERVATIONS = id NE 8 AND id NE 14 AND id NE 117 AND id NE 129 AND
+     id NE 135 AND id NE 150 AND id NE 176 AND id NE 197 AND id NE 203;
+ANALYSIS:
+  TYPE = MIXTURE;
+  ESTIMATOR = MLR;
+  STARTS = 800 200;
+  STITERATIONS = 10;
+  PROCESSORS = 4;
+MODEL:
+  %OVERALL%
+OUTPUT: TECH11;

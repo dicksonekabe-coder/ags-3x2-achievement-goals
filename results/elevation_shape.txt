@@ -1,0 +1,3 @@
+Elevation share of between-profile SS: 90.8%
+Shape share of between-profile SS:     9.2%
+Correlation of Profile 2 and Profile 3 mean vectors: r = 0.99
